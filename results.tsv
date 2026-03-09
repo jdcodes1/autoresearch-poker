@@ -1,1 +1,6 @@
 commit	bb_per_hand	status	description
+a369b18	1.770970	keep	baseline DQN [128,128]
+f819703	1.279120	discard	wider network [256,256] + LR 1e-4
+a0ab62e	1.806250	keep	double LR to 1e-4
+d7ccbe6	1.865760	keep	batch 128 + faster epsilon decay to 0.05 in 10K steps
+c05a0ee	1.201720	discard	3-layer network [128,128,128]

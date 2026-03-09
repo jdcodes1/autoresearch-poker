@@ -21,7 +21,7 @@ BATCH_SIZE = 128
 EPSILON_START = 1.0
 EPSILON_END = 0.05
 EPSILON_DECAY_STEPS = 10_000
-UPDATE_TARGET_EVERY = 1000
+UPDATE_TARGET_EVERY = 2000
 DISCOUNT_FACTOR = 0.99
 TRAIN_EVERY = 1
 # ─────────────────────────────────────────────────────────────────────────────

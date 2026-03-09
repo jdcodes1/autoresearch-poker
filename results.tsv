@@ -23,3 +23,27 @@ ab80560	0.344220	discard	feed both players transitions to agent
 7cd4991	2.033900	discard	5x LR to 5e-4
 21d3cc1	1.767240	discard	longer epsilon decay 20K steps
 cab21a1	1.150900	discard	smaller replay buffer 20K
+b7b0735	2.194540	keep	LR 3e-4
+8116c26	1.476590	discard	LR 4e-4
+e26efc4	1.497430	discard	batch size 256
+24f0521	0.0000	crash	replay init 100 < batch_size 128
+8bdf220	0.188260	discard	replay init 200
+c71f204	1.468100	discard	batch size 64 (with LR 3e-4)
+79a7bcf	0.536440	discard	replay init 1000 (with LR 3e-4)
+842b818	1.763590	discard	LR 2e-4
+28b63a0	1.292730	discard	epsilon_end 0.0 (fully greedy)
+ce91b90	0.206130	discard	epsilon_end 0.1
+180634c	0.651820	discard	self-play training
+df984e0	1.321530	discard	epsilon decay 7500 steps
+8c55cd7	1.376430	discard	epsilon decay 15000 steps
+a028158	1.018520	discard	reseed env every 2000 episodes
+8eb87e2	1.281120	discard	tapered MLP [128,64]
+7b96011	1.270060	discard	replay buffer 30K
+2c1c223	1.484540	discard	discount_factor 0.999
+63eb1c2	1.533390	discard	epsilon_start 0.8 + decay 8K steps
+11c0b4b	1.533440	discard	replay buffer 75K
+e952532	1.227930	discard	MLP [192,192]
+ec46e26	1.196990	discard	target updates every 2500
+49c3a97	1.536770	discard	LR schedule 1e-3 -> 1e-4 at 50%
+0028338	2.044990	discard	replay init 300
+7f38723	1.332530	discard	LR 2.5e-4

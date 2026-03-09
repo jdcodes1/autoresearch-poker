@@ -4,3 +4,22 @@ f819703	1.279120	discard	wider network [256,256] + LR 1e-4
 a0ab62e	1.806250	keep	double LR to 1e-4
 d7ccbe6	1.865760	keep	batch 128 + faster epsilon decay to 0.05 in 10K steps
 c05a0ee	1.201720	discard	3-layer network [128,128,128]
+ba9d99b	2.140260	keep	slower target updates every 2000 steps
+30c489f	1.656970	discard	LR 2e-4 + target updates every 5000
+cf30420	1.213210	discard	larger replay 100K + smaller init 200
+5e0e0c6	1.550310	discard	train every 2 steps
+ab0988a	0.534940	discard	switch to NFSP algorithm
+5ad16ab	2.040400	discard	lower epsilon_end to 0.01
+2ca88b5	0.889430	discard	larger replay init size 1000
+1024098	1.600490	discard	shorter horizon discount_factor 0.95
+f4f6d9d	1.670640	discard	batch 32 + faster epsilon decay 5K steps
+4b77eb1	1.391800	discard	bottleneck architecture [256,128]
+a203ab9	1.574110	discard	smaller network [64,64]
+eb6e658	1.789860	discard	target updates every 3000 steps
+7fea675	1.461230	discard	target updates every 1500 steps
+b046f82	1.933500	discard	lower epsilon_start 0.5
+e96be30	1.631240	discard	larger replay buffer 100K
+ab80560	0.344220	discard	feed both players transitions to agent
+7cd4991	2.033900	discard	5x LR to 5e-4
+21d3cc1	1.767240	discard	longer epsilon decay 20K steps
+cab21a1	1.150900	discard	smaller replay buffer 20K

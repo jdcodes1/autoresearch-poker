@@ -14,7 +14,7 @@ from prepare import (
 
 # ── Hyperparameters (agent edits these) ──────────────────────────────────────
 MLP_LAYERS = [128, 128]
-LEARNING_RATE = 1e-4
+LEARNING_RATE = 3e-4
 REPLAY_MEMORY_SIZE = 50_000
 REPLAY_MEMORY_INIT_SIZE = 500
 BATCH_SIZE = 128
